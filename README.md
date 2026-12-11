@@ -1,6 +1,6 @@
 ### Hi, I'm Sylwester
 
-Software engineer by training, product leader by trade. I spend my days on cloud and AI platforms for the AEC industry, and my evenings building things end to end: hardware, firmware, backends, mobile apps and the agents that run on them.
+I build products end to end: hardware, firmware, backends, mobile apps and the agents that run on them. Software engineer by training. By day I lead product for cloud and AI platforms in the AEC industry.
 
 **Some of the projects I'm working on that are public**
 
