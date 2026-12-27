@@ -6,7 +6,7 @@ I build products end to end: hardware, firmware, backends, mobile apps and the a
 
 - **[Little Keys](https://littlekeys.app)** - take a photo of piano sheet music, hear it played and see the fingering. iOS, live on the [App Store](https://apps.apple.com/app/id6821907713).
 - **[HomeWire](https://homewire.app)** - a VPN remote for your own home network, for iPhone, iPad and Apple Watch. Live on the [App Store](https://apps.apple.com/app/id6825091846).
-- **[I Have A Voice](https://ihaveavoice.app)** - a communication app for people who cannot speak. In public beta before launch.
+- **[I Have A Voice](https://ihaveavoice.app)** - a communication app for people who cannot speak, controlled by touch or by eye movement. Free, for iPhone and iPad. Live on the [App Store](https://apps.apple.com/app/id6758250389).
 
 **What I work on**
 
